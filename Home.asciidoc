@@ -48,3 +48,27 @@ drawChart(region['dataArray'], 'pie','region');
 ...
 
 Untuk menambah suatu grafik visualisasi lagi, terlebih dahulu kita mengatur layout nya. Pertama dengan menambahkan tampilan layoutnya pada views > visin.php
+<img width="483" alt="5" src="https://user-images.githubusercontent.com/61260723/80058705-33248580-8554-11ea-803a-aac77033db22.png">
+
+Kemudian menambahkan variabel yang akan ditambahkan. Disini misalnya saya akan menambah kan var penjualan.
+<img width="605" alt="4" src="https://user-images.githubusercontent.com/61260723/80058783-70891300-8554-11ea-826b-ae5d647e6c67.png">
+
+Variabel diatas berfungsi untuk mengambil data yang ada dari php. Kemudian tambahkan juga drawchart yang berguna untuk menggambar grafik pada layar
+<img width="521" alt="6" src="https://user-images.githubusercontent.com/61260723/80058858-98787680-8554-11ea-9a67-bdf3425f74f3.png">
+
+Untuk menampilkan data, gunakan fungsi drawchart. Ini digunakan sebagai id pemanggil chart apa yang akan digambar pada layar. Disini saya menambahkan Areachart, Scatterchart dan Linechart.
+<img width="585" alt="7" src="https://user-images.githubusercontent.com/61260723/80058913-bc3bbc80-8554-11ea-932f-8d823c17bd06.png">
+
+Kemudian beralih ke controller. Buka file visin.php dalam folder controller. Tambahkan function index untuk menampilkan output
+<img width="509" alt="8" src="https://user-images.githubusercontent.com/61260723/80058950-d70e3100-8554-11ea-94e1-d69921266157.png">
+
+Kemudian tambahkan function untuk grafik yang akan dibuat
+<img width="372" alt="9" src="https://user-images.githubusercontent.com/61260723/80058979-f1480f00-8554-11ea-80bd-a8e72e683df8.png">
+
+Hasil :
+
+<img width="948" alt="1" src="https://user-images.githubusercontent.com/61260723/80059068-2fddc980-8555-11ea-95cb-4720238dafcb.png">
+
+<img width="946" alt="2" src="https://user-images.githubusercontent.com/61260723/80059069-2fddc980-8555-11ea-9f4b-eb4207b4bef9.png">
+
+<img width="949" alt="3" src="https://user-images.githubusercontent.com/61260723/80059076-3409e700-8555-11ea-87b9-aade54298369.png">
