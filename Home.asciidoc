@@ -48,7 +48,7 @@ drawChart(region['dataArray'], 'pie','region');
 ...
 
 Untuk menambah suatu grafik visualisasi lagi, terlebih dahulu kita mengatur layout nya. Pertama dengan menambahkan tampilan layoutnya pada views > visin.php
-<img width="483" alt="5" src="https://user-images.githubusercontent.com/61260723/80058705-33248580-8554-11ea-803a-aac77033db22.png">
+
 
 Kemudian menambahkan variabel yang akan ditambahkan. Disini misalnya saya akan menambah kan var penjualan.
 <img width="605" alt="4" src="https://user-images.githubusercontent.com/61260723/80058783-70891300-8554-11ea-826b-ae5d647e6c67.png">
